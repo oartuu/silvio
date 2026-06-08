@@ -1,0 +1,50 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de ambiente
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Dados brutos
+datasets/*
+!datasets/.gitkeep
+
+# Arquivos gerados
+outputs/*
+!outputs/.gitkeep
+
+exports/
+reports/
+
+# Arquivos temporários
+temp/
+tmp/
+
+# Pandas exports
+*.xlsx
+*.xls
+*.csv
+
+# Exceto datasets de exemplo (opcional)
+#!datasets/sample.csv
