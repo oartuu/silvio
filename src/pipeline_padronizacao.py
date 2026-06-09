@@ -121,6 +121,18 @@ def main():
     )
 
     # -----------------------------------
+    # remover nulos
+    # -----------------------------------
+
+    print(f"Registros antes: {len(df):,}")
+
+    df = df.dropna(subset=["data"])
+
+    print(f"Registros depois: {len(df):,}")
+
+
+
+    # -----------------------------------
     # Criar atributos temporais
     # -----------------------------------
 
